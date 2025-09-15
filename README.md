@@ -59,13 +59,6 @@ Endometriosis often goes undiagnosed for years and has significant effects on wo
 - Women in the workplace
 - HR departments
 - General public
-
----
-
-## 🌐 LinkedIn Post
-
-👉 [Share this project on LinkedIn](your-link-here) *(replace with actual link when live)*
-
 ---
 
 ## 🙏 Final Thought
